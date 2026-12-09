@@ -1,0 +1,381 @@
+{
+  "preprocessing": {
+    "raw_rows": 7999,
+    "invalid_num_rows_removed": 3,
+    "negative_ammonia_clipped": 10,
+    "duplicates_found": 0,
+    "clean_rows": 7996,
+    "safe_count": 912,
+    "unsafe_count": 7084,
+    "train_size": 5597,
+    "val_size": 1199,
+    "test_size": 1200,
+    "features": [
+      "aluminium",
+      "ammonia",
+      "arsenic",
+      "barium",
+      "cadmium",
+      "chloramine",
+      "chromium",
+      "copper",
+      "flouride",
+      "bacteria",
+      "viruses",
+      "lead",
+      "nitrates",
+      "nitrites",
+      "mercury",
+      "perchlorate",
+      "radium",
+      "selenium",
+      "silver",
+      "uranium"
+    ]
+  },
+  "feature_metadata": {
+    "aluminium": {
+      "label": "Aluminium (Al)",
+      "unit": "mg/L",
+      "threshold": 2.8,
+      "ref": "Dataset Threshold (>2.8 mg/L); WHO Operational Goal <=0.2 mg/L"
+    },
+    "ammonia": {
+      "label": "Ammonia (NH3)",
+      "unit": "mg/L",
+      "threshold": 32.5,
+      "ref": "Dataset Threshold (>32.5 mg/L); US EPA Chloramine Precursor"
+    },
+    "arsenic": {
+      "label": "Arsenic (As)",
+      "unit": "mg/L",
+      "threshold": 0.01,
+      "ref": "WHO GDWQ & US EPA MCL (0.01 mg/L)"
+    },
+    "barium": {
+      "label": "Barium (Ba)",
+      "unit": "mg/L",
+      "threshold": 2.0,
+      "ref": "US EPA MCL (2.0 mg/L)"
+    },
+    "cadmium": {
+      "label": "Cadmium (Cd)",
+      "unit": "mg/L",
+      "threshold": 0.005,
+      "ref": "US EPA MCL (0.005 mg/L); WHO GDWQ (0.003 mg/L)"
+    },
+    "chloramine": {
+      "label": "Chloramine",
+      "unit": "mg/L",
+      "threshold": 4.0,
+      "ref": "US EPA MRDL (4.0 mg/L)"
+    },
+    "chromium": {
+      "label": "Chromium (Cr)",
+      "unit": "mg/L",
+      "threshold": 0.1,
+      "ref": "US EPA MCL (0.1 mg/L); WHO GDWQ (0.05 mg/L)"
+    },
+    "copper": {
+      "label": "Copper (Cu)",
+      "unit": "mg/L",
+      "threshold": 1.3,
+      "ref": "US EPA Action Level (1.3 mg/L); WHO GDWQ (2.0 mg/L)"
+    },
+    "flouride": {
+      "label": "Fluoride (F-)",
+      "unit": "mg/L",
+      "threshold": 1.5,
+      "ref": "WHO GDWQ (1.5 mg/L)"
+    },
+    "bacteria": {
+      "label": "Bacteria",
+      "unit": "CFU/mL (norm.)",
+      "threshold": 0.0,
+      "ref": "US EPA Revised Total Coliform Rule / Zero Pathogen Goal"
+    },
+    "viruses": {
+      "label": "Viruses",
+      "unit": "PFU/mL (norm.)",
+      "threshold": 0.0,
+      "ref": "US EPA Surface Water Treatment Rule (MCLG = 0)"
+    },
+    "lead": {
+      "label": "Lead (Pb)",
+      "unit": "mg/L",
+      "threshold": 0.015,
+      "ref": "US EPA Action Level (0.015 mg/L); WHO GDWQ (0.01 mg/L)"
+    },
+    "nitrates": {
+      "label": "Nitrates (NO3-)",
+      "unit": "mg/L",
+      "threshold": 10.0,
+      "ref": "US EPA MCL (10 mg/L as N); WHO GDWQ (50 mg/L as NO3-)"
+    },
+    "nitrites": {
+      "label": "Nitrites (NO2-)",
+      "unit": "mg/L",
+      "threshold": 1.0,
+      "ref": "US EPA MCL (1.0 mg/L as N); WHO GDWQ (3.0 mg/L as NO2-)"
+    },
+    "mercury": {
+      "label": "Mercury (Hg)",
+      "unit": "mg/L",
+      "threshold": 0.002,
+      "ref": "US EPA MCL (0.002 mg/L); WHO GDWQ (0.006 mg/L)"
+    },
+    "perchlorate": {
+      "label": "Perchlorate (ClO4-)",
+      "unit": "ug/L",
+      "threshold": 56.0,
+      "ref": "Dataset Threshold (>56); US EPA Regulatory Determination"
+    },
+    "radium": {
+      "label": "Radium (Ra)",
+      "unit": "pCi/L",
+      "threshold": 5.0,
+      "ref": "US EPA MCL Combined Ra-226/Ra-228 (5 pCi/L)"
+    },
+    "selenium": {
+      "label": "Selenium (Se)",
+      "unit": "mg/L",
+      "threshold": 0.5,
+      "ref": "Dataset Threshold (>0.5); US EPA MCL (0.05 mg/L); WHO (0.04 mg/L)"
+    },
+    "silver": {
+      "label": "Silver (Ag)",
+      "unit": "mg/L",
+      "threshold": 0.1,
+      "ref": "US EPA Secondary Standard NSDWR (0.10 mg/L)"
+    },
+    "uranium": {
+      "label": "Uranium (U)",
+      "unit": "mg/L",
+      "threshold": 0.3,
+      "ref": "Dataset Threshold (>0.3); US EPA MCL & WHO (0.03 mg/L)"
+    }
+  },
+  "experiments": [
+    {
+      "id": "Model 1",
+      "description": "1 Hidden Layer (16)",
+      "architecture": "20 - 16 - 1",
+      "hidden_layers": "16",
+      "num_hidden_layers": 1,
+      "total_hidden_nodes": 16,
+      "learning_rate": 0.01,
+      "max_epochs": 100,
+      "epochs_run": 100,
+      "batch_size": 32,
+      "class_weight": "None",
+      "accuracy": 0.9458,
+      "precision": 0.7571,
+      "recall": 0.7737,
+      "f1_score": 0.7653,
+      "roc_auc": 0.9729,
+      "confusion_matrix": [
+        [
+          1029,
+          34
+        ],
+        [
+          31,
+          106
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.970754716981132,
+          "recall": 0.9680150517403575,
+          "f1-score": 0.96938294865756,
+          "support": 1063.0
+        },
+        "1": {
+          "precision": 0.7571428571428571,
+          "recall": 0.7737226277372263,
+          "f1-score": 0.7653429602888087,
+          "support": 137.0
+        },
+        "accuracy": 0.9458333333333333,
+        "macro avg": {
+          "precision": 0.8639487870619946,
+          "recall": 0.8708688397387919,
+          "f1-score": 0.8673629544731843,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9463673629829291,
+          "recall": 0.9458333333333333,
+          "f1-score": 0.9460883833187944,
+          "support": 1200.0
+        }
+      }
+    },
+    {
+      "id": "Model 2",
+      "description": "2 Hidden Layers (32-16)",
+      "architecture": "20 - 32 - 16 - 1",
+      "hidden_layers": "32-16",
+      "num_hidden_layers": 2,
+      "total_hidden_nodes": 48,
+      "learning_rate": 0.01,
+      "max_epochs": 100,
+      "epochs_run": 100,
+      "batch_size": 32,
+      "class_weight": "None",
+      "accuracy": 0.9483,
+      "precision": 0.7483,
+      "recall": 0.8248,
+      "f1_score": 0.7847,
+      "roc_auc": 0.9769,
+      "confusion_matrix": [
+        [
+          1025,
+          38
+        ],
+        [
+          24,
+          113
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9771210676835081,
+          "recall": 0.9642521166509878,
+          "f1-score": 0.9706439393939394,
+          "support": 1063.0
+        },
+        "1": {
+          "precision": 0.7483443708609272,
+          "recall": 0.8248175182481752,
+          "f1-score": 0.7847222222222222,
+          "support": 137.0
+        },
+        "accuracy": 0.9483333333333334,
+        "macro avg": {
+          "precision": 0.8627327192722176,
+          "recall": 0.8945348174495815,
+          "f1-score": 0.8776830808080809,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9510023947962636,
+          "recall": 0.9483333333333334,
+          "f1-score": 0.9494178766835017,
+          "support": 1200.0
+        }
+      }
+    },
+    {
+      "id": "Model 3",
+      "description": "3 Hidden Layers (64-32-16)",
+      "architecture": "20 - 64 - 32 - 16 - 1",
+      "hidden_layers": "64-32-16",
+      "num_hidden_layers": 3,
+      "total_hidden_nodes": 112,
+      "learning_rate": 0.001,
+      "max_epochs": 100,
+      "epochs_run": 100,
+      "batch_size": 32,
+      "class_weight": "None",
+      "accuracy": 0.9517,
+      "precision": 0.7842,
+      "recall": 0.7956,
+      "f1_score": 0.7899,
+      "roc_auc": 0.9702,
+      "confusion_matrix": [
+        [
+          1033,
+          30
+        ],
+        [
+          28,
+          109
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9736098020735156,
+          "recall": 0.9717779868297272,
+          "f1-score": 0.972693032015066,
+          "support": 1063.0
+        },
+        "1": {
+          "precision": 0.7841726618705036,
+          "recall": 0.7956204379562044,
+          "f1-score": 0.7898550724637681,
+          "support": 137.0
+        },
+        "accuracy": 0.9516666666666667,
+        "macro avg": {
+          "precision": 0.8788912319720096,
+          "recall": 0.8836992123929658,
+          "f1-score": 0.881274052239417,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9519823952336718,
+          "recall": 0.9516666666666667,
+          "f1-score": 0.9518190316329594,
+          "support": 1200.0
+        }
+      }
+    },
+    {
+      "id": "Model 4",
+      "description": "3 Hidden Layers (64-32-16) + Class Weight",
+      "architecture": "20 - 64 - 32 - 16 - 1",
+      "hidden_layers": "64-32-16",
+      "num_hidden_layers": 3,
+      "total_hidden_nodes": 112,
+      "learning_rate": 0.001,
+      "max_epochs": 100,
+      "epochs_run": 100,
+      "batch_size": 32,
+      "class_weight": "Balanced",
+      "accuracy": 0.9458,
+      "precision": 0.7535,
+      "recall": 0.781,
+      "f1_score": 0.767,
+      "roc_auc": 0.9743,
+      "confusion_matrix": [
+        [
+          1028,
+          35
+        ],
+        [
+          30,
+          107
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9716446124763705,
+          "recall": 0.967074317968015,
+          "f1-score": 0.9693540782649693,
+          "support": 1063.0
+        },
+        "1": {
+          "precision": 0.7535211267605634,
+          "recall": 0.781021897810219,
+          "f1-score": 0.7670250896057348,
+          "support": 137.0
+        },
+        "accuracy": 0.9458333333333333,
+        "macro avg": {
+          "precision": 0.862582869618467,
+          "recall": 0.874048107889117,
+          "f1-score": 0.8681895839353521,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9467421811904825,
+          "recall": 0.9458333333333333,
+          "f1-score": 0.9462548520597067,
+          "support": 1200.0
+        }
+      }
+    }
+  ],
+  "best_model_id": "Model 3"
+}
